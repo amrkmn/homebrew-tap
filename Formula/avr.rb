@@ -1,8 +1,8 @@
 class Avr < Formula
   desc "Avrea command-line client"
   homepage "https://avrea.com/"
-  url "https://github.com/avrea-com/cli/archive/refs/tags/v0.12.0.tar.gz"
-  sha256 "56d6a17920709668ab95f68bf453d3ce086e05621604d8ca706b622a435cf5fa"
+  url "https://github.com/avrea-com/cli/archive/refs/tags/v0.13.0.tar.gz"
+  sha256 "61eb8467a25746fa50c4e50e329a85719a0b388bfa665169103aebadebd8fafc"
   license "Apache-2.0"
   head "https://github.com/avrea-com/cli.git", branch: "main"
 
