@@ -13,9 +13,10 @@ class PlayitAgent < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "c9bec72ff638ab4c9d76377c62b533d0dcebfbd6a849aa935865723f7c06fa33"
-    sha256 cellar: :any,                 arm64_linux:  "4a249014337f2d1c189cea28146e319256d203b4e980b8b3898ac9143f4661de"
-    sha256 cellar: :any,                 x86_64_linux: "8cdfcaef45707f7ca1f4ade2922932456d43b5afba611d6b833bac993aca73f0"
+    manifest_sha256 "e85888a545c3ef910b4fdb767b5f3ffeccf3e75c0068af3982715a36ccac8b81"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "9be7b475448e6226a13b5fca84dc7eec12cae83af62db602767eb0b5a5a4bd8b"
+    sha256 cellar: :any,                 arm64_linux:  "25c5f5e459367c3389cc35e29e56423c72c1ae8fa60f8655f2646b81b4544cef"
+    sha256 cellar: :any,                 x86_64_linux: "7a19807e81173be7e4493dadd256bcbf3e0dec35d0544f7852820a2241a9b8c8"
   end
 
   depends_on "rust" => :build
