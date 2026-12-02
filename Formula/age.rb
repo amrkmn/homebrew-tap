@@ -7,9 +7,10 @@ class Age < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "ef26cf9d4a41733b8655c58c845f4bda5bce7efe2aecfa1d6d2f7fa21939fbae"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "2fca570784c42f5a73a1a0aec0b2f83c2afbd7321efaf72dcd8b7bb33c8502f6"
-    sha256 cellar: :any,                 x86_64_linux: "4c2e6f924679f0e13402c2e6254d402893e39daef9bb6ba9095e1f4d54493b9f"
+    manifest_sha256 "6b269c92c8137fdc02f0daf6c474a559b232299e1289beece88f987c28fd1c1c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "47c30c38203a74f7d95796c8e937928a69a12ce7737afffcb5627740620314ae"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "212878879bd90bb13406047c4ba3bf765a0142025b14b4ab16241a5c29b8f7b5"
+    sha256 cellar: :any,                 x86_64_linux: "f4df7d81c66483fa4c7df990f2595012bc440fec5cd0cbb6cc5a3145bacccc07"
   end
 
   depends_on "go" => :build
