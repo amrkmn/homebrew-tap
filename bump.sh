@@ -19,7 +19,8 @@ version="$2"
 branch="bump-${name}-${version}"
 
 # Guard from livecheck.yml: skip if branch already exists
-if [[ -n "$(git ls-remote --heads origin "${branch}")" ]]
+remote_branch="$(git ls-remote --heads origin "${branch}")"
+if [[ -n "${remote_branch}" ]]
 then
   echo "Skipping ${name} ${version} - branch '${branch}' already exists"
   exit 0
