@@ -36,8 +36,10 @@ class QwenCode < Formula
       rm_r(dir) if dir.basename.to_s != "#{os}-#{arch}"
     end
 
-    (qwen_code/"vendor/landlock-run").glob("*").each do |dir|
-      rm_r(dir) if dir.basename.to_s != "#{arch}-#{os}"
+    %w[landlock-run session-scan].each do |vendor_dir|
+      (qwen_code/"vendor"/vendor_dir).glob("*").each do |dir|
+        rm_r(dir) if dir.basename.to_s != "#{arch}-#{os}"
+      end
     end
   end
 
