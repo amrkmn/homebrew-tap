@@ -13,10 +13,10 @@ class Surge < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    manifest_sha256 "98e506230997f38fdbf169192a0c5c288586f37eb9e2a65936fe7a80409dab71"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "c7b674bf5bb11347ecad78d97dd5d6b0ab43ae2de6faeb48082a9bb140c9f82e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "4b648fc24c9fda16760eda28572860765282dbd002c4d0213285211d13e0c589"
-    sha256 cellar: :any,                 x86_64_linux: "f6b3bd9d5df801041a466b4d96d5469caf37a6b351a8bd1dddf5e9f00c430c45"
+    manifest_sha256 "c29c37cb6552147d2cc09c3360ae0858f3f2ee27b2d2a44716fa40073b29c0f2"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "78bf6b708e21cb0244ca79b8ee8264c1ebee760576698e3900e61fff0258eec2"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "83cfce140d2618458810e284009fa7deaf838ce384d42ed743cf7f9241a55ab4"
+    sha256 cellar: :any,                 x86_64_linux: "059494312fe381c7467babbb96bc3b5006def38b2e6fe857d068d9fe016bf58c"
   end
 
   depends_on "go" => :build
