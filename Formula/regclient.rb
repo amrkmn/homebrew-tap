@@ -8,9 +8,10 @@ class Regclient < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "dc5cec18deda2d4796db86dba26c6dfe12692a18858a81f936d2a5d50f001617"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "c7a642f276e097735dcfa130eab4f8ec5ecc84e03afd2df330dcff1b1987d30d"
-    sha256 cellar: :any,                 x86_64_linux: "cb3478ce1b5268275205d379f8b9745102ba0451482093f29dcc4037b6bd10fc"
+    manifest_sha256 "97879846af8a4ce5224e5a290136f385b6a97146fb47982b49930784c2a4a16a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "4ddd52d77b883e84869b9c15addf1b45d8cd4f3fd818e0a5983978900ae0e5d6"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "4ffde7026ce036b5d5b0988703cae357c4da0a0eb1e137eef40a0cc3a988be27"
+    sha256 cellar: :any,                 x86_64_linux: "b9a951044b4b4b6536bbd576f3c6da05279eb00f40a293d861c5f8500bf78c4d"
   end
 
   depends_on "go" => :build
