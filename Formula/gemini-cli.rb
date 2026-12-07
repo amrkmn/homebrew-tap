@@ -7,10 +7,10 @@ class GeminiCli < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    manifest_sha256 "46a1f37c555a3e527431819b454fd068696b0a10f07e1366c3b26d8c7a143eff"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "6ea4f2e85050a8b6e826dcd9e16524d6441ced9a943aabe5cdb1b1d984a700c9"
-    sha256 cellar: :any,                 arm64_linux:  "09f67a5886cfc99f3f09fd04258dda7fc2953d4a1b1518b4cf96fadb6047c1b9"
-    sha256 cellar: :any,                 x86_64_linux: "81ee41d226912155a8b489270df4bf866e12ac535b4b4daf9b66c85a9cd87cc0"
+    manifest_sha256 "92b009ffedf3eb41722227e4de96a2f037bb7f1a1c5bc602bedcf7ab276a1548"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "691d9b15ecea6d5b4443600f85531a1c95243c244c883007ba732e67e88573a8"
+    sha256 cellar: :any,                 arm64_linux:  "0abd8062135d562f64190d632ca08d3f2de9c8cf75497e646c96ffd498605d48"
+    sha256 cellar: :any,                 x86_64_linux: "29f1a20878025fad8b7ace8364c1fdbd865782b75a204275213300ab36301652"
   end
 
   depends_on "node"
