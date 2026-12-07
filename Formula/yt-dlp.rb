@@ -9,10 +9,10 @@ class YtDlp < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    manifest_sha256 "f488e9ed2fb127064e78183c05a90a3385dab716603c0b3381b0540dd4dfb515"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "044162774f637ed48de11a581eb6fc0ac7e62d22e39e1e68566056ae61190f4c"
-    sha256 cellar: :any,                 arm64_linux:  "be1dec4f353ce19fa1d67372c0a8a529fc4c6ca8df8c297fea6e53c490f446e2"
-    sha256 cellar: :any,                 x86_64_linux: "148b57217f56a90551f94527108aa4c681e96b08e669ab4a462451a6062429b8"
+    manifest_sha256 "99af489d9742bbb06dcd769adc47161d6db50d96394e6cc17422e4b7005064cc"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "8274b33875a9eb9dd16b924477239b3fdd2533a3c6d57ddd5b21a58a68893a31"
+    sha256 cellar: :any,                 arm64_linux:  "ac791adbccec8efed9871e578d4d264cdde20566327e1ace19413074c579196f"
+    sha256 cellar: :any,                 x86_64_linux: "8e9d78bf33a659c64dc2921d7fc48c7684168a1ff2ae3172c687264af7db27c5"
   end
 
   head do
