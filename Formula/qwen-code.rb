@@ -23,7 +23,7 @@ class QwenCode < Formula
     qwen_code = libexec/"lib/node_modules/@qwen-code/qwen-code"
 
     # Remove incompatible pre-built binaries
-    rm_r(qwen_code/"vendor/ripgrep")
+    rm_r(qwen_code.glob("node_modules/@qwen-code/native-*/vendor/ripgrep"))
     rm_r(qwen_code/"opentui-assets") if (qwen_code/"opentui-assets").exist?
 
     os = OS.mac? ? "darwin" : "linux"
@@ -34,12 +34,6 @@ class QwenCode < Formula
 
     qwen_code.glob("node_modules/@qwen-code/audio-capture/prebuilds/*").each do |dir|
       rm_r(dir) if dir.basename.to_s != "#{os}-#{arch}"
-    end
-
-    %w[landlock-run session-scan].each do |vendor_dir|
-      (qwen_code/"vendor"/vendor_dir).glob("*").each do |dir|
-        rm_r(dir) if dir.basename.to_s != "#{arch}-#{os}"
-      end
     end
   end
 
