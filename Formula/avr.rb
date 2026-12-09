@@ -8,10 +8,10 @@ class Avr < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    manifest_sha256 "b9a25c976cef318eb05a40ecce34ee360d13985213cafc52a4770122d73a2b84"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "7425d5427f374dad06bb2be6f4d1dc5eee23f58390ae9c03f085c728c43a5e67"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "5acccd262c0c9da1a0633ab7f95aa0d3593fdf90923a17acf18ae249765326c5"
-    sha256 cellar: :any,                 x86_64_linux: "edb1bb28fe1b9212f593510a55aeec3dd3605de64d03d877a6c88c8982fce76f"
+    manifest_sha256 "9b2a121c88e54aaf12155fe499bb6c6425d30fd57b7b6bcd7fdda39adcc263f6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "55f4617d24249efbd4f15350d107841598e01cdce337fb4635d7f0b8f9dd8ecb"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "c5d025fbd1c54183ed49aaebc4d0bbccbdc4e23d448891a4faf1de5b6d84a802"
+    sha256 cellar: :any,                 x86_64_linux: "d80b9a8fd292002562728e4c539812446d2baba07598d47365934c300c86c3a9"
   end
 
   depends_on "go" => :build
