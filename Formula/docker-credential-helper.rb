@@ -8,9 +8,10 @@ class DockerCredentialHelper < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "ba5029c1a9be973d91fdc00af071d2bb1f358830290d9b7ddd1c3b3505bca6c3"
-    sha256 cellar: :any,                 arm64_linux:  "78e239cf1ee4904ad0c50bfcb29a86a6ded3227d1f2246f53757707c5549d65b"
-    sha256 cellar: :any,                 x86_64_linux: "85520dedc5f1e48f42b25ba850c2451e78519ff1e7d4a381d2f365105cab1015"
+    manifest_sha256 "aefcc128c9419b42fdbc34fbd14febe0f0e5f5ada367903e35c325dbaddfb8c3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "3d53ebc81e8d779cd0868d6c1671faec1bcd53eadebaefc158175e4b5252b8cc"
+    sha256 cellar: :any,                 arm64_linux:  "e0de46149efb1818bedf8ac2bc1edf43cb4b6c95dce843ae51f27fc491c173a8"
+    sha256 cellar: :any,                 x86_64_linux: "5225dc30d71d5bbb52df805053ac6465e9f361a6b5d79fcc0b35aa947947a84d"
   end
 
   depends_on "go" => :build
