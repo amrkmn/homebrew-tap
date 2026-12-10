@@ -8,9 +8,10 @@ class Rclone < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "a797b9336936f9a55bca35e05c1f6a0a92a4493ef08dcc88813a3c93b30efd8d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "0a41e05759a97b6f2e61eb87b5cd279ec6c8e92ea708eea2ec8953a4cad6fbc5"
-    sha256 cellar: :any,                 x86_64_linux: "c891fe44171f1aaed49c18cc0bc8c56df397ec8a5ee0b0b0c70dbb8a99a0f502"
+    manifest_sha256 "9e6f7aa989b236e4aa2f5bb7254ea547354e3960ca90000e769b32adc8a13dcc"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "55a276d2b19c7c1aaa72a6a99baf38a6842123bd73e70570c87a31a905afa334"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "8926ea2b25942f1d8e76c13ee43c71667ab39b4a8ce9af480cf3718ac9556c5f"
+    sha256 cellar: :any,                 x86_64_linux: "44a1b41d667b1cf88765996bba625102b94c77b9f0acb58c353cefe3cf17e46c"
   end
 
   depends_on "go" => :build
