@@ -1,8 +1,8 @@
 class PlayitAgent < Formula
   desc "Secure tunnel client to expose local servers via Playit.gg"
   homepage "https://github.com/playit-cloud/playit-agent"
-  url "https://github.com/playit-cloud/playit-agent/archive/refs/tags/v2.1.0.tar.gz"
-  sha256 "c3b1a58c638dc4a67be338418cb117b9ae28d9e9e94d7be1e943969170fce765"
+  url "https://github.com/playit-cloud/playit-agent/archive/refs/tags/v2.1.1.tar.gz"
+  sha256 "ec20abea25c0c8ccf40595802281351e6d6002ca8cb7cff0fc9ef0eddf852ed1"
   license "BSD-2-Clause"
   head "https://github.com/playit-cloud/playit-agent.git", branch: "master"
 
