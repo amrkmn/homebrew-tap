@@ -8,10 +8,10 @@ class Croc < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    manifest_sha256 "1e4ed58c49ba0be0f0ad5c3f6b545f7c7ebc5699e68dba3220fc5cfebb2e8b1a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "198dba40d8bf23bdd8d71032cd8a7e58066358aaaca28abc861b80ecdfb1b35d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "5017bfa0c576acb1641b6b52403565207900f8f44b9a9e27f6597a32d403ac0d"
-    sha256 cellar: :any,                 x86_64_linux: "14a5efb5d053aae8d944f6d2aa1c4a46b19e14c7b6fb4fdc474cf69a32db0ff7"
+    manifest_sha256 "0b2a35c0ddd37bcf809d48ef111a36477a5bed72d10350d4baa1872e8feaa7be"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "a9d25d6e8ef9227a9a1226be20c0cc45fc3d8032bfd2e2b47959d0e0836b8994"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "18f024bf3fbec5a2452f70e5cdea2a22d75c3a8d620a9856aa1fb49f2274955e"
+    sha256 cellar: :any,                 x86_64_linux: "7673adb00e1e55c133f9e775711c8a87061a1c4c27776165d3f82572257e5cca"
   end
 
   depends_on "go" => :build
