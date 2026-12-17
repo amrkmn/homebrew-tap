@@ -19,7 +19,6 @@ class Opencode < Formula
   end
 
   depends_on "bun" => :build
-  depends_on "python@3.15" => :build
   depends_on "rust" => :build
   depends_on "zig@0.16" => :build
   depends_on "ripgrep"
@@ -40,39 +39,29 @@ class Opencode < Formula
     end
   end
 
-  # Ghostty's `translate_c` dependency pins this archive in its build.zig.zon.
-  # Zig fails to fetch it on macOS CI with `HttpHeadersOversize`.
-  resource "aro" do
-    url "https://github.com/vancluever/arocc/archive/ecbc5c799574e0da2758a961b12efa586007f03c.tar.gz"
-    sha256 "aa54487bd727e8fa36744ff0a824dedb2f4ca45f4c2d4d9d2437cf5fd3d0ad1a"
+  allow_network_access! :test
 
-    livecheck do
-      skip "pinned commit"
+  def fetch
+    (buildpath/"ghostty").install resource("ghostty")
+    cd "ghostty" do
+      system "zig", "build", "--fetch=all"
     end
+    system "cargo", "fetch", *std_cargo_fetch_args, "--manifest-path", "packages/process-daemon/Cargo.toml"
+    system "bun", "install", "--frozen-lockfile"
   end
 
   def install
-    # Build the persistent PTY helper from source instead of embedding the prebuilt npm binary
-    (buildpath/"ghostty").install resource("ghostty")
     ENV["GHOSTTY_SOURCE_DIR"] = buildpath/"ghostty"
-    cd "ghostty" do
-      system "zig", "fetch", resource("aro").cached_download
-    end
-    system "cargo", "install", *std_cargo_args(root: buildpath/"opencode-pty", path: "packages/process-daemon")
     ENV["OPENCODE_PTY_BIN"] = buildpath/"opencode-pty/bin/opencode-pty"
-
     ENV["OPENCODE_VERSION"] = version.to_s
     ENV["OPENCODE_CHANNEL"] = "latest"
+    ENV["OPENCODE_ZIG_CPU"] = Hardware.zig_cpu(ENV.effective_arch).to_s
 
-    # Fix server errors when building with Bun 1.4.2 by disabling splitting
-    # https://github.com/anomalyco/opencode/issues/48645
-    # https://github.com/NixOS/nixpkgs/issues/563241
-    inreplace "packages/cli/script/build.ts", "splitting: true,", "splitting: false,"
-
-    system "bun", "install", "--frozen-lockfile"
+    # Build the persistent PTY helper from source instead of embedding the prebuilt npm binary
+    system "cargo", "install", *std_cargo_args(path: "packages/process-daemon", root: buildpath/"opencode-pty")
 
     cd "packages/cli" do
-      system "bun", "--bun", "./script/build.ts", "--single", "--skip-install"
+      system "bun", "--bun", "./script/build.ts", "--single", "--skip-install", "--skip-ripgrep", "--skip-web-ui"
       bin.install Pathname.pwd.glob("dist/cli-*/bin/opencode").first
     end
 
