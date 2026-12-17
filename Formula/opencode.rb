@@ -12,10 +12,10 @@ class Opencode < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    manifest_sha256 "20aef18d11f95fccc5bfc4985528150d0b240bd565aa0c06c95891585a7d268a"
-    sha256 arm64_tahoe:  "030b7afd4106ff0e305061a3b08b3384bcc7f45aa3d93225ddc4f20d944c7f46"
-    sha256 arm64_linux:  "c750925c88baf15fb106e5f732bf0077d15fce0d3d02e564e1e450b92b7e6e51"
-    sha256 x86_64_linux: "5c90f570ec44d9f216b88c4d2532775a1908e40cdaaaf7bde6c0986f672188d4"
+    manifest_sha256 "127e14e373169f96aa5825aa0378e92bb6ba0f0703ad3afb9f7c0e52ca55987b"
+    sha256 arm64_tahoe:  "953fca376adc2a467b3cf3aa1951b62efc41d901ad6fbbfe577fab90960fabd4"
+    sha256 arm64_linux:  "0237f8df6c005744347f8f01d35058afc904355294719e0b8ac08fb47494173a"
+    sha256 x86_64_linux: "2e4f583602364ad836f4707c6b8b78efcb69ffd636dceef0e43db2daf3274370"
   end
 
   depends_on "bun" => :build
