@@ -1,8 +1,8 @@
 class GeminiCli < Formula
   desc "Interact with Google Gemini AI models from the command-line"
   homepage "https://github.com/google-gemini/gemini-cli"
-  url "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.74.0.tgz"
-  sha256 "2ac927d29fbd2bcf8f9f0b8b565ef7a447ba573bdba88f21bc0f0d9e24d30b9e"
+  url "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.74.1.tgz"
+  sha256 "12d15ca4ec5e94022ef7a82ea18328beb3c785d3cdb5fc1c42504f84bf2ae412"
   license "Apache-2.0"
 
   bottle do
