@@ -7,10 +7,10 @@ class QwenCode < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    manifest_sha256 "a2eed69c9ce846ab97e5210ed2cd05fb4e1bab0c72d11f928c8f9d505ded561a"
-    sha256               arm64_tahoe:  "ae2c4e4c5911d4e16e780c77b142a326ef3d984a4e37d68cacbbd52749cf8857"
-    sha256 cellar: :any, arm64_linux:  "c29e70ce6ea7d80661cb9fde5a0f12ebf4ccb9c93a7db320f4d9a441a709aab6"
-    sha256 cellar: :any, x86_64_linux: "06f9b024cafe39285fe027a0754ac9f33f0b615248a1ab0ee083978babdcebae"
+    manifest_sha256 "8ade49aad741eea4ec65af9179f48995f12e7f250a7533d00d4c91c03546fe87"
+    sha256               arm64_tahoe:  "ff29aca880743cebdac6f98e16a94809fd11d9b5d78d046704c9c49a6826a6e6"
+    sha256 cellar: :any, arm64_linux:  "421ed7341270777e38aca9f3b08fe740671dd267b51dc85275f54062c336a615"
+    sha256 cellar: :any, x86_64_linux: "de0531c2f9023b4d31868743a8d336360f732ebd3dd12f2ccec2a82ba92d3253"
   end
 
   depends_on "node"
