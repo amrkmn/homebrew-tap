@@ -1,8 +1,8 @@
 class Opencode < Formula
   desc "AI coding agent, built for the terminal"
   homepage "https://opencode.ai"
-  url "https://github.com/anomalyco/opencode/archive/refs/tags/v2.6.6.tar.gz"
-  sha256 "fa288235fea6b2f9c3d0dd0247ce2fec169098383017a6c1ef7fb341f4060372"
+  url "https://github.com/anomalyco/opencode/archive/refs/tags/v2.6.7.tar.gz"
+  sha256 "9a8b45ef1992a4897a4551d725ed1a46b93970263c3b51a1a0b209c3cc8023c4"
   license "MIT"
 
   livecheck do
