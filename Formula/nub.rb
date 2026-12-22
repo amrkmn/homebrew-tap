@@ -12,10 +12,10 @@ class Nub < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    manifest_sha256 "45434e15335b863cfc651657c733319d2f0fa0617b73cbc6186df0093b559bbe"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "3278611812b6c9aab29e877ea785d03b88f2fb6c544d54f742fd9288de324c45"
-    sha256 cellar: :any,                 arm64_linux:  "eabe14840a86b8d295c969e367136ed83eff77030d960b381e1d43bca3680ec8"
-    sha256 cellar: :any,                 x86_64_linux: "df7d3f3af72874c46799a4a3c1a4a824d2e818c69f72af8d2ccfc400251dd093"
+    manifest_sha256 "01dfa8274341b427bbf78e3392af9897913c6b6601ffeb848997814e0ef6e66a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "9195b628e04a6510fb9bb2962a896e5ff5eae97d1409be86b96eb8aae63d9d1e"
+    sha256 cellar: :any,                 arm64_linux:  "33b565ca50605033be6acb5819a85b4c8fc343db67b6a1311e765e041645b022"
+    sha256 cellar: :any,                 x86_64_linux: "e210689a466781f768b697c010ae65b35ec4f04efcc02aebf1e26b0e05d41ea9"
   end
 
   depends_on "cmake" => :build
