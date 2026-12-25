@@ -1,8 +1,8 @@
 class Crush < Formula
   desc "Glamourous AI coding agent for your favourite terminal"
   homepage "https://charm.sh/crush"
-  url "https://registry.npmjs.org/@charmland/crush/-/crush-1.2.0.tgz"
-  sha256 "356979d9028f5cc9eb3b24b9d0f9209dcd7f050d919a9e0fd732f83deba17d7b"
+  url "https://registry.npmjs.org/@charmland/crush/-/crush-1.2.1.tgz"
+  sha256 "9d119f15dc528c513d3a70f6fe94d317e9b666715b7fca82295fa4999c8eb840"
   license "FSL-1.1-MIT"
 
   bottle do
