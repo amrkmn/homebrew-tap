@@ -7,10 +7,10 @@ class Crush < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    manifest_sha256 "b9420c40aac3074192e460e8789948784c6fcf824f5be5b24864f20f54a019f6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "f57892d98c7ae0c4551f7fb01f6389217d25fbdd2686db58e37890063be0b768"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "33898b3e32d613a225a19bd1e9eccec59a66eb6514682bf550736a585f17fe0c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "6b60294e338e42f1fbfb0289404a9fa6f801bec500868b1044bbcf40d35f4d5a"
+    manifest_sha256 "c295486632e135c787ab687e0b5a6c9efba3f0727806990c46391628fba73625"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "ae27f7b629bdfe780481160e883485670ee07875ad62e3f19e42d68af00ec477"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "2c919eadcd4984b3a7e401142b09679c44b3fb4dc3567bae60f9f41257e411ee"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "699388963e75ad4e3331c00459bd60b2a55d4e7acb6c692acfe389f0b047284f"
   end
 
   depends_on "node"
