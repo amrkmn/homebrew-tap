@@ -4,6 +4,7 @@ class Distrobox < Formula
   url "https://github.com/89luca89/distrobox/archive/refs/tags/2.0.0.tar.gz"
   sha256 "8961851ab75f760dd64486f474d192758922ba6087bc3abf57b6cc7e356fd75a"
   license "GPL-3.0-only"
+  revision 1
   head "https://github.com/89luca89/distrobox.git", branch: "main"
 
   bottle do
@@ -13,10 +14,20 @@ class Distrobox < Formula
     sha256 cellar: :any_skip_relocation, x86_64_linux: "de5a4d921088e3e11bd6ad65a3a319bc170248e701e48cc096db61177c2d4b8d"
   end
 
+  depends_on "go" => :build
   depends_on :linux
 
   def install
-    system "./install", "--prefix", prefix
+    args = %W[
+      PREFIX=#{prefix}
+      BINDIR=#{bin}
+      MANDIR=#{man1}
+      BASHCOMPDIR=#{bash_completion}
+      ZSHCOMPDIR=#{zsh_completion}
+      ICONDIR=#{share}/icons/hicolor
+    ]
+    args << "VERSION=#{version}" unless build.head?
+    system "make", "install", *args
   end
 
   def caveats
@@ -28,6 +39,7 @@ class Distrobox < Formula
   end
 
   test do
+    assert_match version.to_s, shell_output("#{bin}/distrobox --version")
     system bin/"distrobox-create", "--dry-run"
   end
 end
