@@ -51,7 +51,7 @@ class Nub < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/nub --version")
-    assert_match "Usage: nub nubx", shell_output("#{bin}/nubx --help")
+    assert_match "Usage: nubx", shell_output("#{bin}/nubx --help")
 
     (testpath/"package.json").write <<~JSON
       {
