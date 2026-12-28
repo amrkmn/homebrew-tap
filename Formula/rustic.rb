@@ -8,9 +8,10 @@ class Rustic < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "ba63c686b1bfb9b49af0068cfe3eba5c140813b7dd771f8f7c7e6a46577e1442"
-    sha256 cellar: :any,                 arm64_linux:  "df57b06953fd44b73566ce80bf306cd054f7149ba36dc004503e7aad3fdac7e8"
-    sha256 cellar: :any,                 x86_64_linux: "55f2ad3f93e32305882eb42bca5deb3b65938b20d4f1d95ec36ca508d6171c7c"
+    manifest_sha256 "688283fdc393e36e0ad17a9f8e2c0e02b07d62c885c6a67a1db6d4314fae3975"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "4db900c4624ccb9e201ad079f14b4241cdf98eff9648f5b896d16e6afb7b97ed"
+    sha256 cellar: :any,                 arm64_linux:  "97f589ecfe068339a670bd184f23e155fee406d68ed406cde0857e9200e30815"
+    sha256 cellar: :any,                 x86_64_linux: "fa85d2a7eb896857a6b909f0c3ef91c75bd70dc51dfb5c34734444768c1a4203"
   end
 
   depends_on "rust" => :build
