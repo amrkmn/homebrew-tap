@@ -6,6 +6,11 @@ class CloudflareSpeedCli < Formula
   license "GPL-3.0-only"
   head "https://github.com/kavehtehrani/cloudflare-speed-cli.git", branch: "main"
 
+  livecheck do
+    url :stable
+    strategy :github_releases
+  end
+
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
     manifest_sha256 "8bcf93a46ae5356a927e928abc4ebf029e315cb29e99dafa6db50af184cde2c2"
