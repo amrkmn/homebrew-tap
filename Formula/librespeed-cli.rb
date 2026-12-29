@@ -1,8 +1,8 @@
 class LibrespeedCli < Formula
   desc "Command-line client for LibreSpeed"
   homepage "https://github.com/librespeed/speedtest-cli"
-  url "https://github.com/librespeed/speedtest-cli/archive/refs/tags/v1.0.15.tar.gz"
-  sha256 "3f7af37e4b3190859fe9438ec35a53708ba40cfb03c4a3fc517d5d6284a97fbd"
+  url "https://github.com/librespeed/speedtest-cli/archive/refs/tags/v1.0.16.tar.gz"
+  sha256 "005fa1adaaf5046dc010491823131fdf81d8d140dfce2a6ad5103d2302fb04f1"
   license "LGPL-3.0-only"
   head "https://github.com/librespeed/speedtest-cli.git", branch: "master"
 
