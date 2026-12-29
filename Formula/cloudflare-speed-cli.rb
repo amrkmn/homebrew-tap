@@ -1,8 +1,8 @@
 class CloudflareSpeedCli < Formula
   desc "CLI for internet speed test via cloudflare"
   homepage "https://github.com/kavehtehrani/cloudflare-speed-cli"
-  url "https://github.com/kavehtehrani/cloudflare-speed-cli/archive/refs/tags/v1.0.13.tar.gz"
-  sha256 "87048e0dc00d4067c680fb6309f59fa524dc23bcfc4801177ce783f4b79e99c9"
+  url "https://github.com/kavehtehrani/cloudflare-speed-cli/archive/refs/tags/v1.1.1.tar.gz"
+  sha256 "35955e9952e0b25f9333653e1e761b3a48f5f7d3a59a1c2c0c172da662346420"
   license "GPL-3.0-only"
   head "https://github.com/kavehtehrani/cloudflare-speed-cli.git", branch: "main"
 
