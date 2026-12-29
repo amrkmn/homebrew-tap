@@ -8,9 +8,10 @@ class LibrespeedCli < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "ba461f1631c4a4521b5c34cd89f7d96a9aad5f95a39becfd10c53b7b840896d6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "7df576f26555ef2a2170fb20c18b050d478affb85964db84af6f860218e2e883"
-    sha256 cellar: :any,                 x86_64_linux: "f949bd8c7bd2c7ee7ef0f4285e6ce5ab4a4de84a09fcc3730bf0c8f3be9c6b3f"
+    manifest_sha256 "b45cbf4a5e411ce7f8ab058d03d89bb554742863c8390de686cd7ec8617d28e5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "7a692cd4a6a75b9437c81bb10747b371ef5abcd918c73a5e054e3b13181010eb"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "9ffddb151b23bec1ffd670d82eb878910fa2093baf13aefaefa1f3e467c729d4"
+    sha256 cellar: :any,                 x86_64_linux: "44bc09a8717ae93926f7e871940672ccd0abf4c799f416140b307d6ffff52a43"
   end
 
   depends_on "go" => :build
