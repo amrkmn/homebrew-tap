@@ -13,10 +13,10 @@ class CloudflareSpeedCli < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    manifest_sha256 "8bcf93a46ae5356a927e928abc4ebf029e315cb29e99dafa6db50af184cde2c2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "417b14b51f446d09adadb6d504a2e95137fa5f8a715c9ba7114143f1ecff09bf"
-    sha256 cellar: :any,                 arm64_linux:  "0814311cffb17c4550c7aa74d29aff97932aa83aaf89d85f5447adb588571080"
-    sha256 cellar: :any,                 x86_64_linux: "f0c57eb5bcf3c34bf603dfea05d387f18845073ab6c998829b68bc998d8dd14e"
+    manifest_sha256 "520409c51887e9b3b8347903eadaa6d298739dfc08ac1ce1016e53bbc43d62d4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "2ed5957af5da409cc1d9d66e544bc95ad108142e515cb24f3ca24182380b2158"
+    sha256 cellar: :any,                 arm64_linux:  "67468ea6e235cf876949a690356070a9b362d8a7aa1eb9082d697537d123645f"
+    sha256 cellar: :any,                 x86_64_linux: "d1b2ee09d9f507583940bc0414a2a2bcb710dc5a5f11f8d32eef1b780b68a8db"
   end
 
   depends_on "rust" => :build
