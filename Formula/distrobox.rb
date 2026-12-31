@@ -8,9 +8,9 @@ class Distrobox < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/amrkmn/tap"
-    manifest_sha256 "fda636e827903e452ceb8a8a5dbd961f1798051143e2ee60d69e33824a9316f0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "04cf91e7203c7c417281c8ed93283640f978d70d69537726b37659ef54691c06"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "98563026085b3b6925f35931e08a6345ba16a4a4f4cde77a40f6655600729f54"
+    manifest_sha256 "e854897b021b9f15ac08593f84793d5701eaecdfac17cde438be9ffd9133188a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "67ef90e46f1e574b7d2cd5133398d510869f47adf494a85261e7952eadd2f156"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "bdfc3ddbc0451bec5c106855266c38f2ac36f07c2d8327e47bfacf2960063e2d"
   end
 
   depends_on "go" => :build
